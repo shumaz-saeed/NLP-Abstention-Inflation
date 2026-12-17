@@ -1,0 +1,7 @@
+# Local S1/S2 runner. torch and transformers are only required for
+# --backend transformers. The llama.cpp path does not import them.
+openai>=1.40
+PyYAML>=6.0
+numpy>=1.24
+scipy>=1.11
+tqdm>=4.66
